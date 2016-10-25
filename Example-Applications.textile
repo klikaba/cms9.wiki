@@ -1,4 +1,4 @@
 A list of example Rails applications that demonstrate how to use Cms9. When adding your own examples, please add both Rails and other used plugins versions to your descriptions.
 
 |_. Author |_. Project |_. Comments |
-| klikaba | "Devise with Rails":https://github.com/klikaba/cms9-demo | Rails 5.0.0, Devise 4.2.0, Bootstrap 3, Bootstrap Material Design|
+| klikaba | "Cms9 with Devise":https://github.com/klikaba/cms9-demo | Rails 5.0.0, Devise 4.2.0, Bootstrap 3, Bootstrap Material Design|
