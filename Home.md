@@ -12,6 +12,5 @@ Welcome to the Cms9 Wiki where you'll find lots of additional information about 
 * [Configuration](https://github.com/klikaba/cms9#configuration)
  * [Dependencies](https://github.com/klikaba/cms9#dependencies)
  * [Dragonfly data stores](https://github.com/klikaba/cms9#dragonfly-data-stores)
-
 * [[Contributing]] - How to contribute to Cms9
 * [[Example Applications]] - Example applications built with Cms9 Engine, with different approaches
